@@ -17,7 +17,7 @@ const FreelanceSectionComponent = {
         </h2>
         <p data-testid="freelance-description">
           Through FoCo Websites, I design, build, launch, and maintain fast,
-          custom sites for small and medium businesses.
+          custom sites and web applications for small and medium businesses.
         </p>
         <a
           href="https://focowebsites.com"
@@ -43,6 +43,14 @@ const FreelanceSectionComponent = {
             rel="noopener noreferrer"
           >
             Pantry To Store
+          </a>
+          <a
+            href="https://focowebsites.com/work/stc-address-lookup"
+            data-testid="freelance-case-study"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Sales Tax Colorado
           </a>
         </p>
       </div>
@@ -79,9 +87,10 @@ describe('FreelanceSection Component', () => {
 
   it('backlinks to each case study', () => {
     const caseStudies = wrapper.findAll('[data-testid="freelance-case-study"]')
-    expect(caseStudies.length).toBe(2)
+    expect(caseStudies.length).toBe(3)
     const hrefs = caseStudies.map((link: any) => link.attributes('href'))
     expect(hrefs).toContain('https://andrewsaccountingllc.com')
     expect(hrefs).toContain('https://pantrytostore.com')
+    expect(hrefs).toContain('https://focowebsites.com/work/stc-address-lookup')
   })
 })

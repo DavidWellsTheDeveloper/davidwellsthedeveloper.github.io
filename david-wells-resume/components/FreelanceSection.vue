@@ -30,8 +30,9 @@
               class="text-slate-300 leading-relaxed"
             >
               Through FoCo Websites, I design, build, launch, and maintain fast,
-              custom sites for small and medium businesses — one developer who
-              actually answers the phone, from first sketch to long-term care.
+              custom sites and web applications for small and medium businesses
+              — one developer who actually answers the phone, from first sketch
+              to long-term care.
             </p>
           </div>
 
@@ -84,6 +85,16 @@
                 class="text-slate-300 hover:text-blue-300 underline decoration-slate-600 hover:decoration-blue-300 transition-colors duration-200"
               >
                 Pantry To Store
+              </a>
+              <span class="mx-2 text-slate-600">·</span>
+              <a
+                href="https://focowebsites.com/work/stc-address-lookup"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="freelance-case-study"
+                class="text-slate-300 hover:text-blue-300 underline decoration-slate-600 hover:decoration-blue-300 transition-colors duration-200"
+              >
+                Sales Tax Colorado
               </a>
             </p>
           </div>

@@ -33,7 +33,7 @@ describe('ProjectsSection Component', () => {
       .map(n => n.text())
     expect(names).toEqual(
       expect.arrayContaining([
-        'Nonprofit Event Platform',
+        'Sales Tax Colorado',
         'Pantry To Store',
         'Andrews Accounting',
       ])
@@ -76,16 +76,16 @@ describe('ProjectsSection Component', () => {
     const hrefs = links.map(l => l.attributes('href'))
     expect(hrefs).toContain('https://pantrytostore.com')
     expect(hrefs).toContain('https://andrewsaccountingllc.com')
-    expect(hrefs).toContain('https://focowebsites.com')
+    expect(hrefs).toContain('https://focowebsites.com/work/stc-address-lookup')
   })
 
   it('shows technology stacks for each project', () => {
     const cards = wrapper.findAll('[data-testid="project-card"]')
     const djangoCard = cards.find(c =>
-      c.find('[data-testid="project-name"]').text().includes('Nonprofit')
+      c.find('[data-testid="project-name"]').text().includes('Sales Tax')
     )
     const chips = djangoCard!.find('[data-testid="project-stack"]').text()
     expect(chips).toContain('Django')
-    expect(chips).toContain('Stripe')
+    expect(chips).toContain('Python')
   })
 })

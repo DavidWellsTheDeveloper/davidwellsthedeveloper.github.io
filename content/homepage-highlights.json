@@ -3,7 +3,7 @@
     "Nine years building data-driven web applications and analytics platforms",
     "Scrum Master for a seven-person engineering team; raised velocity 50%",
     "Architected an event-driven AI orchestration platform (Go, Python, Redis Streams, DynamoDB/PostgreSQL on AWS)",
-    "Built a Django event-registration platform for a Northern Colorado nonprofit, from discovery to launch",
+    "Built a Django web application for Sales Tax Colorado—spreadsheet of addresses in, filing-ready workbook out",
     "Relational database design and query tuning delivering 3-5x faster loads; pipelines up to 100x faster"
   ],
   "keyAchievements": [
@@ -20,7 +20,7 @@
     {
       "title": "Full-lifecycle freelance delivery",
       "metric": "Discovery → launch",
-      "description": "Django platforms, headless CMS, and e-commerce storefronts for Northern Colorado businesses and nonprofits"
+      "description": "Django web applications, headless CMS, and e-commerce storefronts for Northern Colorado businesses"
     },
     {
       "title": "Performance & modeling",

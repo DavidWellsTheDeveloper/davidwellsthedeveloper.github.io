@@ -1,17 +1,17 @@
 [
   {
-    "id": "nonprofit-event-platform",
-    "name": "Nonprofit Event Platform",
-    "period": "Recent",
-    "summary": "Custom Django platform replacing a failing Wix site for a Northern Colorado nonprofit—account-based event registration, atomic spot reservation to prevent overbooking, versioned waiver capture, volunteer-friendly admin tools with CSV roster export, and Stripe Checkout donations.",
+    "id": "sales-tax-colorado",
+    "name": "Sales Tax Colorado",
+    "period": "2026",
+    "summary": "Server-driven Django web application for a tax-filing firm—uploaded address spreadsheets become filing-ready workbooks with rates, jurisdictions, and DR 0100 codes; multi-user accounts, deduplicated lookups, and background processing keep busy season moving.",
     "stack": [
       "Django",
       "Python",
-      "Stripe",
-      "Google Cloud Platform",
-      "GitHub Actions"
+      "Excel Import/Export",
+      "Authentication",
+      "Background Processing"
     ],
-    "link": "https://focowebsites.com",
+    "link": "https://focowebsites.com/work/stc-address-lookup",
     "type": "project",
     "verified": true
   },
